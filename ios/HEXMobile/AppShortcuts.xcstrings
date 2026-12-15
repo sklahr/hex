@@ -4,6 +4,15 @@
     "Dictate with ${applicationName}" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Mit ${applicationName} diktieren",
+              "${applicationName}-Diktat starten"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",
@@ -27,6 +36,15 @@
     "Warm ${applicationName} keyboard" : {
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-Tastatur bereithalten",
+              "${applicationName}-Sitzung starten"
+            ]
+          }
+        },
         "en" : {
           "stringSet" : {
             "state" : "new",

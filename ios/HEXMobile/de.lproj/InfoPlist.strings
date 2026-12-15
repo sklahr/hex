@@ -1,0 +1,8 @@
+/* The microphone permission prompt. */
+"NSMicrophoneUsageDescription" = "Hex wandelt auf diesem iPhone in Text um, was du sagst. Der Ton verlässt es nie und wird nach der Transkription gelöscht.";
+
+/* The speech recognition permission prompt. */
+"NSSpeechRecognitionUsageDescription" = "Hex verwendet die Spracherkennung von Apple auf dem Gerät, um in Text umzuwandeln, was du sagst. Nichts davon wird an einen Server gesendet.";
+
+/* The kind of file Hex opens: a Hex words file (.hexwords). */
+"Hex words file" = "Hex-Wörterdatei";
